@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyLoansAdvisor - Financial Services & Business Solutions</title>
+    <meta name="description" content="Professional financial advisory services including business loans, debt syndication, project financing, and more. Expert guidance for your business growth.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>MyLoansAdvisor</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Professional Financial Advisory Services</h1>
+            <p>Empowering businesses with strategic financial solutions, expert guidance, and comprehensive advisory services for sustainable growth.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Get Started</a>
+                <a href="#services" class="btn btn-secondary">Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Financial Services</h2>
+                <p>Comprehensive financial solutions tailored to your business needs</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Business Loans -->
+                <div class="service-card" data-service="business-loans">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Business Loans</h3>
+                    <p>Secured, Unsecured & LAP</p>
+                    <ul class="service-features">
+                        <li>Flexible financing options</li>
+                        <li>Quick approval process</li>
+                        <li>Competitive interest rates</li>
+                    </ul>
+                    <a href="business-loans.html" class="btn btn-outline">Learn More</a>
+                </div>
+
+                <!-- Debt Syndication -->
+                <div class="service-card" data-service="debt-syndication">
+                    <div class="service-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Debt Syndication</h3>
+                    <p>Structured Finance Solutions</p>
+                    <ul class="service-features">
+                        <li>Multiple lender access</li>
+                        <li>Customized syndication</li>
+                        <li>Optimal cost of funds</li>
+                    </ul>
+                    <a href="debt-syndication.html" class="btn btn-outline">Learn More</a>
+                </div>
+
+                <!-- Project Financing -->
+                <div class="service-card" data-service="project-financing">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Project Financing</h3>
+                    <p>Strategic Project Finance</p>
+                    <ul class="service-features">
+                        <li>Long-term capital solutions</li>
+                        <li>Expert financial modeling</li>
+                        <li>Strong lender relationships</li>
+                    </ul>
+                    <a href="project-financing.html" class="btn btn-outline">Learn More</a>
+                </div>
+
+                <!-- Fundraising Services -->
+                <div class="service-card" data-service="fundraising">
+                    <div class="service-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Fundraising Services</h3>
+                    <p>Startups & SME IPOs</p>
+                    <ul class="service-features">
+                        <li>Equity & debt capital</li>
+                        <li>IPO preparation</li>
+                        <li>Investor outreach</li>
+                    </ul>
+                    <a href="fundraising.html" class="btn btn-outline">Learn More</a>
+                </div>
+
+                <!-- Real Estate Brokerage -->
+                <div class="service-card" data-service="real-estate">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Real Estate Brokerage</h3>
+                    <p>Premium Property Solutions</p>
+                    <ul class="service-features">
+                        <li>Curated properties</li>
+                        <li>Transaction support</li>
+                        <li>Market insights</li>
+                    </ul>
+                    <a href="real-estate.html" class="btn btn-outline">Learn More</a>
+                </div>
+
+                <!-- Climate Finance -->
+                <div class="service-card" data-service="climate-finance">
+                    <div class="service-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Climate Finance</h3>
+                    <p>Green Finance Advisory</p>
+                    <ul class="service-features">
+                        <li>ESG-aligned funding</li>
+                        <li>Renewable energy projects</li>
+                        <li>Sustainability credentials</li>
+                    </ul>
+                    <a href="climate-finance.html" class="btn btn-outline">Learn More</a>
+                </div>
+
+                <!-- Leasing Solutions -->
+                <div class="service-card" data-service="leasing">
+                    <div class="service-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Leasing Solutions</h3>
+                    <p>Smart Equipment Leasing</p>
+                    <ul class="service-features">
+                        <li>No large capital outlay</li>
+                        <li>Flexible lease options</li>
+                        <li>Asset upgrade support</li>
+                    </ul>
+                    <a href="leasing.html" class="btn btn-outline">Learn More</a>
+                </div>
+
+                <!-- Trade Finance -->
+                <div class="service-card" data-service="trade-finance">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Trade Finance</h3>
+                    <p>Global Trade Solutions</p>
+                    <ul class="service-features">
+                        <li>Export-import financing</li>
+                        <li>International funding</li>
+                        <li>Overseas expansion</li>
+                    </ul>
+                    <a href="trade-finance.html" class="btn btn-outline">Learn More</a>
+                </div>
+
+                <!-- Working Capital -->
+                <div class="service-card" data-service="working-capital">
+                    <div class="service-icon">
+                        <i class="fas fa-coins"></i>
+                    </div>
+                    <h3>Working Capital</h3>
+                    <p>Smart Liquidity Solutions</p>
+                    <ul class="service-features">
+                        <li>Cash flow management</li>
+                        <li>Invoice discounting</li>
+                        <li>Quick approvals</li>
+                    </ul>
+                    <a href="working-capital.html" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose MyLoansAdvisor?</h2>
+                <p>Your trusted partner in financial success</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Strong Lender Relationships</h3>
+                    <p>Extensive network of financial institutions and lenders for better terms and faster approvals.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Proven Expertise</h3>
+                    <p>Years of experience in financial structuring and advisory services across various industries.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <h3>Customized Solutions</h3>
+                    <p>Tailored financial solutions designed to meet your specific business requirements and goals.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Transparent Processes</h3>
+                    <p>Clear, honest communication throughout the entire process with no hidden fees or surprises.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Timely Execution</h3>
+                    <p>Efficient processing and quick turnaround times to meet your business deadlines.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Lifetime Relationships</h3>
+                    <p>Long-term partnership approach with ongoing support and advisory services.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process">
+        <div class="container">
+            <div class="section-header">
+                <h2>How We Work</h2>
+                <p>Our streamlined process ensures efficient service delivery</p>
+            </div>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Understanding Client Needs</h3>
+                    <p>We begin by thoroughly understanding your business requirements and financial goals.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Preparing Documentation</h3>
+                    <p>Our team helps prepare all necessary documentation and financial statements.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Approaching Lenders</h3>
+                    <p>We leverage our network to approach the most suitable lenders for your needs.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Structuring & Negotiation</h3>
+                    <p>Expert negotiation to secure the best terms and conditions for your financing.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <h3>Finalization & Disbursement</h3>
+                    <p>Final documentation and smooth disbursement of funds to your account.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Need Financial Funding?</h2>
+                    <p>Contact MyLoansAdvisor today to get started with your financial journey. Our experts are ready to help you achieve your business goals.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p><a href="tel:+919319985551">+91 9319985551</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:info@myloansadvisor.com">info@myloansadvisor.com</a></p>
+                                <p><a href="mailto:essdeellp@gmail.com">essdeellp@gmail.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cta-buttons">
+                        <a href="tel:+919319985551" class="btn btn-primary">Request a Callback</a>
+                        <a href="#contact-form" class="btn btn-secondary">Contact Now</a>
+                    </div>
+                </div>
+                <div class="contact-form" id="contact-form">
+                    <h3>Get in Touch</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Your Phone" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="service" name="service" required>
+                                <option value="">Select Service Required</option>
+                                <option value="business-loans">Business Loans</option>
+                                <option value="debt-syndication">Debt Syndication</option>
+                                <option value="project-financing">Project Financing</option>
+                                <option value="fundraising">Fundraising Services</option>
+                                <option value="real-estate">Real Estate Brokerage</option>
+                                <option value="climate-finance">Climate Finance</option>
+                                <option value="leasing">Leasing Solutions</option>
+                                <option value="trade-finance">Trade Finance</option>
+                                <option value="working-capital">Working Capital</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MyLoansAdvisor</h3>
+                    <p>Professional financial advisory services helping businesses achieve their growth objectives through strategic financial solutions and expert guidance.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> +91 9319985551</p>
+                    <p><i class="fas fa-envelope"></i> info@myloansadvisor.com</p>
+                    <p><i class="fas fa-envelope"></i> essdeellp@gmail.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="business-loans.html">Business Loans</a></li>
+                        <li><a href="debt-syndication.html">Debt Syndication</a></li>
+                        <li><a href="project-financing.html">Project Financing</a></li>
+                        <li><a href="fundraising.html">Fundraising Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#disclaimer">Disclaimer</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MyLoansAdvisor. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
