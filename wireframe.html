@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Service Page Wireframe</title>
+  <style>
+    body{font-family:Inter,system-ui,Arial;margin:0}
+    .sec{padding:24px;border-bottom:1px dashed #cbd5e1}
+    .hero{background:#0b2d3a;color:#fff;height:220px;display:flex;align-items:end}
+    .hero .inner{padding:16px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .box{border:1px solid #e2e8f0;padding:10px}
+    @media(max-width:800px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="hero"><div class="inner"><h1>Service Title</h1><p>Subtitle / Value Prop</p></div></div>
+  <div class="sec">Breadcrumb</div>
+  <div class="sec">Intro (1–2 paragraphs)</div>
+  <div class="sec">
+    <h3>Offerings</h3>
+    <div class="grid">
+      <div class="box">Offering</div><div class="box">Offering</div><div class="box">Offering</div>
+    </div>
+  </div>
+  <div class="sec">
+    <h3>Why Choose Us</h3>
+    <div class="grid">
+      <div class="box">Reason</div><div class="box">Reason</div><div class="box">Reason</div>
+    </div>
+  </div>
+  <div class="sec">
+    <h3>Process</h3>
+    <ol><li>Step</li><li>Step</li><li>Step</li></ol>
+  </div>
+  <div class="sec">
+    <h3>Indicative Terms</h3>
+    <ul><li>Term</li><li>Term</li></ul>
+  </div>
+  <div class="sec">
+    <h3>CTA + Contact Form</h3>
+  </div>
+  <div class="sec">Footer</div>
+</body>
+</html>

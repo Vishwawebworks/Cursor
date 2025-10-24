@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyLoansAdvisor Services</title>
+  <meta name="description" content="Corporate-style financial services by MyLoansAdvisor: Debt Syndication, Project Finance, Working Capital, Trade Finance, Green Finance, and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="./assets/img/logo-placeholder.svg" alt="MyLoansAdvisor Logo" class="logo" />
+        <div class="brand-text">
+          <strong>MyLoansAdvisor</strong>
+          <span>Ventures & Advisors LLP</span>
+        </div>
+      </div>
+      <nav class="quick-contacts">
+        <a href="mailto:info@myloansadvisor.com">info@myloansadvisor.com</a>
+        <a href="mailto:essdeellp@gmail.com">essdeellp@gmail.com</a>
+        <a href="tel:+919319985551">+91 93199 85551</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="service-page" data-service="Debt Syndication & Structured Finance">
+    <section class="hero" id="hero">
+      <div class="overlay"></div>
+      <div class="container hero-content">
+        <nav aria-label="Breadcrumb" class="breadcrumb">
+          <a href="#">Home</a>
+          <span>›</span>
+          <a href="#services">Services</a>
+          <span>›</span>
+          <span id="breadcrumb-current">Debt Syndication & Structured Finance</span>
+        </nav>
+        <h1 id="service-title">Debt Syndication & Structured Finance</h1>
+        <p id="service-subtitle" class="subtitle">Unlock Growth Through Smart Capital Structuring</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#contact">Request a Callback</a>
+          <a class="btn" href="tel:+919319985551">Contact Now</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="service-switcher container" aria-label="Switch Services">
+      <label for="serviceSelect" class="visually-hidden">Choose a Service</label>
+      <select id="serviceSelect"></select>
+    </section>
+
+    <section class="intro container" id="intro">
+      <div id="intro-body"></div>
+    </section>
+
+    <section class="offerings container" id="offerings">
+      <h2>Our Offerings</h2>
+      <div class="grid" id="offerings-grid"></div>
+    </section>
+
+    <section class="why-us container" id="why-us">
+      <h2>Why Choose Us</h2>
+      <div class="grid" id="why-grid"></div>
+    </section>
+
+    <section class="process" id="process">
+      <div class="container">
+        <h2>How It Works</h2>
+        <ol class="steps" id="steps-list"></ol>
+      </div>
+    </section>
+
+    <section class="indicative container" id="indicative">
+      <h2>Product Features / Indicative Terms</h2>
+      <ul id="indicative-list" class="indicative-list"></ul>
+    </section>
+
+    <section class="cta-wide" id="cta">
+      <div class="container">
+        <div class="cta-card">
+          <h2>Need Funding? Contact Us</h2>
+          <p>Speak with an advisor now or request a quick callback.</p>
+          <div class="cta-actions">
+            <a class="btn primary" href="#contact">Request a Callback</a>
+            <a class="btn outline" href="mailto:info@myloansadvisor.com">Email Us</a>
+            <a class="btn" href="tel:+919319985551">Call +91 93199 85551</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h2>Contact My Loans Advisor</h2>
+            <p>We typically respond within 1 business day.</p>
+            <ul class="contact-list">
+              <li><a href="mailto:info@myloansadvisor.com">info@myloansadvisor.com</a></li>
+              <li><a href="mailto:essdeellp@gmail.com">essdeellp@gmail.com</a></li>
+              <li><a href="tel:+919319985551">+91 93199 85551</a></li>
+            </ul>
+          </div>
+          <form id="contactForm" class="contact-form" novalidate>
+            <input type="text" name="name" placeholder="Full Name" aria-label="Full Name" required>
+            <input type="email" name="email" placeholder="Email" aria-label="Email" required>
+            <input type="tel" name="phone" placeholder="Phone" aria-label="Phone" required pattern="[0-9+\-() ]{7,20}">
+            <select name="service" aria-label="Service Required" required id="serviceField"></select>
+            <textarea name="message" placeholder="Message" aria-label="Message" rows="4"></textarea>
+            <input type="text" name="company" class="hp" autocomplete="off" tabindex="-1" aria-hidden="true">
+            <button type="submit" class="btn primary">Submit</button>
+            <p class="form-note" id="formNote">We value your privacy. Your information is kept confidential.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>About</h3>
+        <p>MyLoansAdvisor partners with businesses to arrange debt, project finance, and strategic capital solutions with transparency and speed.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:info@myloansadvisor.com">info@myloansadvisor.com</a></li>
+          <li><a href="mailto:essdeellp@gmail.com">essdeellp@gmail.com</a></li>
+          <li><a href="tel:+919319985551">+91 93199 85551</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> MyLoansAdvisor</span>
+    </div>
+  </footer>
+
+  <script src="./assets/js/services-data.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>
